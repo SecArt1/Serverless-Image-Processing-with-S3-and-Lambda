@@ -1,0 +1,50 @@
+{
+  "resource": "/upload",
+  "path": "/upload",
+  "httpMethod": "POST",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Host": "api-id.execute-api.us-east-1.amazonaws.com",
+    "User-Agent": "test-client/1.0",
+    "X-Forwarded-For": "127.0.0.1",
+    "X-Forwarded-Port": "443",
+    "X-Forwarded-Proto": "https"
+  },
+  "multiValueHeaders": {},
+  "queryStringParameters": null,
+  "multiValueQueryStringParameters": null,
+  "pathParameters": null,
+  "stageVariables": null,
+  "requestContext": {
+    "resourceId": "123456",
+    "resourcePath": "/upload",
+    "httpMethod": "POST",
+    "extendedRequestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+    "requestTime": "09/Apr/2015:12:34:56 +0000",
+    "path": "/dev/upload",
+    "accountId": "123456789012",
+    "protocol": "HTTP/1.1",
+    "stage": "dev",
+    "domainPrefix": "testprefix",
+    "requestTimeEpoch": 1428582896000,
+    "requestId": "c6af9ac6-7b61-11e6-9a41-93e8deadbeef",
+    "identity": {
+      "cognitoIdentityPoolId": null,
+      "accountId": null,
+      "cognitoIdentityId": null,
+      "caller": null,
+      "accessKey": null,
+      "sourceIp": "127.0.0.1",
+      "cognitoAuthenticationType": null,
+      "cognitoAuthenticationProvider": null,
+      "userArn": null,
+      "userAgent": "test-client/1.0",
+      "user": null
+    },
+    "domainName": "testprefix.testDomainName",
+    "apiId": "1234567890"
+  },
+  "body": "{\"fileName\":\"test.jpg\",\"fileType\":\"image/jpeg\",\"fileSize\":1024}",
+  "isBase64Encoded": false
+}
